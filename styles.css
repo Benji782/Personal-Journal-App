@@ -1,0 +1,92 @@
+:root{
+    margin:0;
+    background-color: #1C245E;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.web-title{
+    color: aliceblue;
+    display:inline-block;
+    height:3rem;
+    margin:1rem;
+    font-size: 2rem;
+}
+.wrapper{
+    display: flex;
+    flex-direction: row;
+}
+.wrapper div{
+    padding: 1em;
+}
+
+.entry-content{
+    display: flex;
+    flex-direction: column;
+}
+.entry-title{
+    all:unset;
+    font-size: 2rem;
+    margin: 1rem 0;
+    width:fit-content;
+    color: aliceblue;
+}
+.entry-text{
+    width:40vw;
+    height: 40vh;
+    text-align:  left;
+}
+.journal-log{
+    border: solid;
+    border-width: 1px;
+    height:90vh;
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    background-color: #161d4f;
+}
+.journal-log div{
+    background-color: rgb(44, 73, 148);
+    color:aliceblue;
+    margin: 1em 0;
+    border-radius: 1em;
+    padding: 1em;
+}
+.entry-submit{
+    all:unset;
+    background-color: #3d4586;
+    color: antiquewhite;
+    margin:1rem 0;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.entry-submit:hover{
+    cursor: pointer;
+    transform:scale(1.05);
+}
+
+.entry-submit:active{
+    transform: scale(0.95);
+}
+.default-entry{
+    text-align: center;
+    font-size: larger;
+}
+.journal-log div:hover{
+cursor:pointer;
+transform:scale(1.05);
+}
+
+.journal-log div:active{
+    transform:scale(0.95)
+}
+.current-date{
+    color:aliceblue;
+    font-size: 3vh;
+}
+.topic{
+    display: flex;
+    flex-direction: column;
+}
+.topic-list{
+    width: 10em;
+}

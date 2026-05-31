@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <span class="web-title" id="web-title">Personal Journal App</span>
+    <div class="wrapper" id="wrapper">
+        <div class="journal-log" id="journal-log">
+            <div class="default-entry" id="default-entry">+</div>
+        </div>
+        <div class="entry-content" id="entry-content">
+            <input class="entry-title" id="entry-title">
+            <textarea class="entry-text" id="entry-text" placeholder="blah blah blah here's a sample entry with nothing in it."></textarea>
+            <button class="entry-submit" id="entry-submit">+</button>
+        </div>
+        <div class="topic" id="topic">
+            <input class="new-topic" id="new-topic" type="text" placeholder="Make a New Topic">
+            <select class="topic-list" id="topic-list">
+                <option class="default-topic" id="default-topic" selected hidden>Choose a topic</option>
+            </select>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
